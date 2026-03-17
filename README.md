@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0b0b0b,35:2a0000,70:7a0000,100:ff1e00&text=THEVINU%20KALHARA&fontColor=ffffff&fontAlignY=36&fontSize=56&desc=F1%20Mode%20Developer%20%7C%20Code%20at%20Pole%20Position&descAlignY=60&animation=twinkling" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0b0b0b,35:2a0000,70:7a0000,100:ff1e00&text=THEVINU%20BANDARA&fontColor=ffffff&fontAlignY=36&fontSize=56&desc=F1%20Mode%20Developer%20%7C%20Code%20at%20Pole%20Position&descAlignY=60&animation=twinkling" alt="header" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&pause=900&color=FF1E00&center=true&vCenter=true&width=1000&height=62&lines=Lights+Out+and+Code+Away;Shipping+features+with+race+pace;Clean+architecture+at+top+speed;Precision.+Performance.+Consistency.)](https://git.io/typing-svg)
 
