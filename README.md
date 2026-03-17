@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Thevinu%20Kalhara&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Creative%20Builder%20%7C%20Always%20Learning&descAlignY=58" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0b132b,30:1c2541,70:3a506b,100:5bc0be&text=Thevinu%20Kalhara&fontColor=ffffff&fontAlignY=36&fontSize=52&desc=Full%20Stack%20Developer%20%7C%20Creative%20Builder%20%7C%20Always%20Learning&descAlignY=58&animation=fadeIn" alt="header" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=900&color=00E5FF&center=true&vCenter=true&width=900&height=60&lines=Hi%2C+I'm+Thevinu+%F0%9F%91%8B;I+build+fast%2C+clean+and+scalable+apps;Turning+ideas+into+real+digital+products;Welcome+to+my+GitHub+Universe+%F0%9F%9A%80)](https://git.io/typing-svg)
 
